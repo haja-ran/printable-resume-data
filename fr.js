@@ -67,6 +67,48 @@ export default {
     label: "Expériences",
     value: [
       {
+        tags: ["Freelance", "À distance"],
+        date: "Avril 2025 à aujourd’hui",
+        company: "Letsignit",
+        city: "Marseille",
+        title: "Développeur TypeScript",
+        tech: ["TypeScript", "Vue", "Astro", "Web Components", "Docker"],
+
+        description: [
+          "Mission indépendante de développement TypeScript chez Letsignit, à Marseille en télétravail, dans un environnement organisé en feature teams.",
+        ],
+
+        role: [
+          "Développement avec Vue, Astro et les Web Components.",
+          "Travail sur le Design System dans une architecture en monorepo et microfrontends.",
+          "Utilisation de l’IA et d’une approche de développement guidée par les spécifications (Spec-Driven).",
+          "Pratique du BDD (Behavior-Driven Development).",
+          "Travail avec les pipelines CI/CD et Docker.",
+        ],
+
+        stack: [
+          "TypeScript",
+          "Vue",
+          "Astro",
+          "Web Components",
+          "Design System",
+          "Monorepo",
+          "Microfrontends",
+          "IA",
+          "Spec-Driven",
+          "BDD",
+          "CI/CD",
+          "Docker",
+        ],
+
+        links: [
+          {
+            label: "Letsignit",
+            href: "https://www.linkedin.com/company/10979320/",
+          },
+        ],
+      },
+      {
         tags: ["Freelance"],
         logo:
           "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' xml:space='preserve' fill-rule='evenodd' stroke-linejoin='round' stroke-miterlimit='2' clip-rule='evenodd' viewBox='0 0 20 20'%3E%3Cpath fill='%23fff' fill-rule='nonzero' d='M14.02 0h-2.65L6.13 14.6a.65.65 0 0 1-.57.4H3.33L8.72 0H0v20h20V0h-3.33l-5.24 14.6a.65.65 0 0 1-.57.4H8.63l5.39-15Z'/%3E%3C/svg%3E",
