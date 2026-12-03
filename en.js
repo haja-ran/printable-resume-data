@@ -71,6 +71,7 @@ export default {
         tags: ["Freelance", "Remote"],
         date: "April 2025 to present",
         company: "Letsignit",
+        logo: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAIkSURBVHgB7VTRbRpBEJ11+DcdGCoIrgCowDgNYJQCMBVgKjAUEN25gXCugKMC7AoCHVwDyea9vbfociKxbClRLN1Io2F3Z+e9ebOHWWONNdbY/2T+ZjSwf2DAWcN7/O1qBxvspC7JHk5cars0K+yNhvsJwiP8An4LnDvA71u1vJ55e/5NjR2KXAbWIoL1HGGLdW4v28I+nHn7/qND8Nhkq8LwBqFAsaca8wFCX8sRvA1far0iGeR0AnmcYZ1KXt6bwq911gf4Iux5G/IOcvdnFayrUpYj8B0LqTuwdreIGQv4z58uBLpR+kbEEo4K8R7+UWqxoXlQoIyxwU44FxgXO3hXHZEIZ7W3cm5r7He1f06lQlcOhLx1lXsQ6FYEUgEdQnNmD1KE6o1Qb8jDqACZZRU5o+QBnGca0bmkLQmU72UOIjniWF15eK67bYEXIkcFqeRE9Y8KfEMYKvHeypnNRIxZKcqOpAhBVpRba0oaz2aqEW0ccp3rm/fbI2jla3J6MAk2LzW/qZhHEmN1vVAXfKgrP7m+QtFnPiTcY1dTjsleaSTAjvcsKjXakXH9u+fjc1++Hn7ZK8E5Gr7qib3SSGAHiZeQmB0XAH9yyfrxVLIUGlj56DpWqtTTcVGJ0WdU6E8EWiGR4M5lAN6eACUAx8A558aZOxZ3OVRiCkeTvEV+mnspgf/bILesk5MaSWgAX8Gpv++/bnw/8Kk11lhjjb1n+wnd/+/igJV7GQAAAABJRU5ErkJggg==",
         city: "Marseille",
         title: "TypeScript Developer",
         tech: ["TypeScript", "Vue", "Astro", "Web Components", "Docker"],
